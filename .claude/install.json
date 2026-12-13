@@ -1,0 +1,27 @@
+{
+  "project": "Työkalu.xcodeproj",
+  "apps": {
+    "Työkalu": {
+      "scheme": "Työkalu",
+      "platforms": [
+        "ios",
+        "mac-designed-for-ipad"
+      ],
+      "configurations": {
+        "Release": "Työkalu (com.bennokress.tyokalu)",
+        "Debug": "Työkalu als Debug-Build, ersetzt die Release-App, weil beide dieselbe Bundle-ID haben"
+      }
+    }
+  },
+  "defaults": {
+    "debug": {
+      "app": "Työkalu",
+      "configuration": "Debug"
+    },
+    "release": {
+      "app": "Työkalu",
+      "configuration": "Release"
+    }
+  },
+  "notes": []
+}
