@@ -1,0 +1,17 @@
+{
+  "docs": [
+    {
+      "path": "Työkalu.xcodeproj",
+      "scheme": "Työkalu",
+      "sources": [
+        "Työkalu"
+      ]
+    }
+  ],
+  "branching": {
+    "work": "feature",
+    "merge": "merge-commit",
+    "pullRequest": "merge",
+    "remote": "origin"
+  }
+}
